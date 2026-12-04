@@ -9,7 +9,7 @@ class Solution {
         }
         }
         for(int j=0;j<n-1;j++){
-            if(i<n-1 && grid[i][j]==grid[i][j+1]){
+            if(grid[i][j]==grid[i][j+1]){
                 return false;
             }
         }
