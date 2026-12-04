@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/sreeramgopalL/leetcode_problems/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/sreeramgopalL/leetcode_problems/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/sreeramgopalL/leetcode_problems/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [3142-check-if-grid-satisfies-conditions](https://github.com/sreeramgopalL/leetcode_problems/tree/master/3142-check-if-grid-satisfies-conditions) |
 ## Binary Search
 |  |
 | ------- |
@@ -155,4 +156,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/sreeramgopalL/leetcode_problems/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Matrix
+|  |
+| ------- |
+| [3142-check-if-grid-satisfies-conditions](https://github.com/sreeramgopalL/leetcode_problems/tree/master/3142-check-if-grid-satisfies-conditions) |
 <!---LeetCode Topics End-->
